@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>FRENTE A LA CUEVA MISTERIOSA </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <img src="portada.jfif" alt="cueva misteriosa" class="top-image">
+    <p id="storyText"></p>
+    <div class="buttons">
+      <a href="pagina3.html" class="btn">entrar a la cueva </a>
+      <a href="pagina4.html" class="btn">seguir el camino </a>
+    </div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const name = params.get("name") || "Sobreviviente";
+    const rol = params.get("rol") || "Explorador";
+
+    const storyText = document.getElementById("storyText");
+    storyText.innerHTML = `
+      <strong>${name}</strong>, como <strong>${rol}</strong>, eres responsable de cuidas sus vidas durante el recorrido.
+      <br><br>
+      El aire es frío y húmedo mientras te acercas a la entrada de la cueva. Las paredes de roca parecen susurrarte historias de antiguos aventureros que nunca regresaron. 
+      Dicen que dentro hay un tesoro, pero nadie ha logrado salir para contarlo. Una sensación de misterio y peligro recorre tu espalda.
+    `;
+  </script>
+</body>
+</html>
